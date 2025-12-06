@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Blog</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Bienvenido al Blog Técnico sobre "Estructura de Datos: Grafos"</h1>
+    </header>
+
+    <div class="container">
+        <article class="post">
+            <h2>Introducción a los Grafos: Nodos, Aristas y Tipos.</h2>
+
+            <p><strong>¿Qué es un grafo?</strong></p>
+            <p>Un grafo es una estructura que permite representar relaciones entre elementos. Está formado por:</p>
+
+            <ul>
+                <li><strong>Vértices o nodos:</strong> objetos o puntos que representan entidades.</li>
+                <li><strong>Aristas o ejes:</strong> conexiones o relaciones entre los nodos.</li>
+            </ul>
+
+            <p>Los grafos se utilizan para modelar redes sociales, mapas, rutas, sistemas de comunicación, dependencias
+                entre tareas, entre muchos otros.</p>
+
+            <p><strong>Conceptos clave:</strong></p>
+            <ul>
+                <li><strong>Nodo:</strong> cada punto que representa un elemento dentro del grafo.</li>
+                <li><strong>Arista:</strong> la conexión entre dos nodos.</li>
+                <li><strong>Grado:</strong> número de aristas conectadas a un nodo.</li>
+            </ul>
+
+            <p><strong>Tipos de grafos:</strong></p>
+            <ul>
+                <li><strong>Grafo Dirigido:</strong> las aristas tienen una dirección.</li>
+                <li><strong>Grafo No Dirigido:</strong> la relación es doble vía.</li>
+                <li><strong>Grafo Ponderado:</strong> cada arista tiene un valor o peso (distancia, costo, tiempo,
+                    etc.).</li>
+            </ul>
+            <p><strong>Ejemplo visual:</strong></p>
+            <img src="img/GrafoNoDirigido.png" alt="">
+        </article>
+
+        <article class="post">
+            <h2>Representación de Grafos</h2>
+
+            <p>Cuando un grafo se guarda en la memoria de una computadora, existen dos formas principales de
+                representarlo:</p>
+
+            <ul>
+                <li><strong>1. Lista de Adyacencia:</strong> Es una estructura donde cada nodo almacena una lista de los
+                    nodos con los que está conectado.
+                    Es muy eficiente en espacio para grafos dispersos (aquellos con pocas aristas en comparación con el
+                    número de nodos).</li>
+
+                <li><strong>Ventajas</strong> Muy eficiente en espacio para grafos dispersos (pocas conexiones). <br>
+                    Facil de recorrer.</li>
+
+                <p><strong>Ejemplo visual:</strong></p>
+                <img src="img/listaAdyacencia.png" alt="">
+
+                <li><strong>2. Matriz de Adyacencia:</strong> Se usa una matriz bidimensional V X V (donde V es el
+                    número de nodos). Si hay una arista del nodo i al nodo j,
+                    la celda [i, j] se marca (generalmente con un 1 o el peso de la arista).Énfasis: Es eficiente en
+                    tiempo para consultar si existe una arista entre dos nodos (solo hay que mirar una celda: O(1)).
+                </li>
+
+                <li><strong>Ventajas</strong> Muy eficiente en tiempo para consultar si dos nodos están conectados.<br>
+                    Útil en grafos densos</li>
+
+                <p><strong>Ejemplo visual:</strong></p>
+                <img src="img/matrizAdyacencia.png" alt="">
+            </ul>
+        </article>
+
+        <article class="post">
+            <h2>Algoritmos de Recorrido de Grafos: BFS y DFS Explicados.</h2>
+
+            <p>Explicación de los dos algoritmos fundamentales que permiten visitar todos los nodos de un grafo de forma
+                sistemática.</p>
+
+            <ul>
+                <strong>Búsqueda en Amplitud (BFS - Breadth-First Search):</strong>Visita los nodos por "niveles".
+                    Empieza en el nodo inicial, visita a todos sus vecinos directos, luego a los vecinos de esos
+                    vecinos, y así sucesivamente.
+
+                <li><strong>Mecanismo Clave:</strong> Utiliza una cola (Queue). </li>
+                <li><strong>Uso Típico:</strong> Encontrar el camino más corto en términos del número de aristas.</li> <br>
+
+                <strong>Búsqueda en Profundidad (DFS - Depth-First Search):</strong>Explora tan lejos como sea
+                    posible a lo largo de cada rama antes de retroceder (backtracking). Va "hacia el fondo" primero.
+
+                <li><strong>Mecanismo Clave:</strong> Utiliza una pila (Stack) (o la pila de llamadas de recursión). </li>
+                <li><strong>Uso Típico:</strong>Detección de ciclos, ordenamiento topológico.</li>
+
+            </ul>
+        </article>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Blog Técnico. Estefania Chilito Zuñiga - 93056</p>
+    </footer>
+
+</body>
+
+</html>
